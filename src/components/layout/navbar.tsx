@@ -34,7 +34,7 @@ export function Navbar() {
         className={cn(
           "relative z-[75] flex w-full max-w-6xl items-center justify-between gap-4 rounded-2xl border px-4 py-2.5 transition-all duration-300",
           scrolled || mobileOpen
-            ? "glass border-border shadow-lg shadow-black/20"
+            ? "border-border bg-card/95 shadow-lg shadow-black/20 backdrop-blur-md backdrop-saturate-150 lg:bg-card/65"
             : "border-transparent bg-transparent",
         )}
       >
