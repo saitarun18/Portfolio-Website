@@ -79,7 +79,7 @@ export default async function ProjectDetailPage({
       </div>
 
       {/* Cover */}
-      <div className="relative mt-10 aspect-[21/9] overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-card-2 to-card">
+      <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-card-2 to-card sm:aspect-video lg:aspect-[21/9]">
         <div
           className="absolute inset-0 opacity-70"
           style={{
@@ -87,8 +87,8 @@ export default async function ProjectDetailPage({
               "radial-gradient(120% 120% at 0% 0%, color-mix(in oklab, var(--secondary) 25%, transparent), transparent 45%), radial-gradient(120% 120% at 100% 100%, color-mix(in oklab, var(--accent) 25%, transparent), transparent 45%)",
           }}
         />
-        <div className="absolute inset-0 grid place-items-center">
-          <span className="text-5xl font-bold tracking-tight sm:text-7xl">
+        <div className="absolute inset-0 grid place-items-center px-4">
+          <span className="text-balance text-center text-3xl font-bold tracking-tight sm:text-5xl lg:text-7xl">
             {project.title}
           </span>
         </div>

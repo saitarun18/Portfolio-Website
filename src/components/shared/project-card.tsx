@@ -26,7 +26,7 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
             }}
           />
           <div className="absolute inset-0 grid place-items-center px-6">
-            <span className="text-balance text-center text-4xl font-bold tracking-tight text-foreground/80">
+            <span className="text-balance text-center text-2xl font-bold tracking-tight text-foreground/80 sm:text-3xl lg:text-4xl">
               {project.title}
             </span>
           </div>
