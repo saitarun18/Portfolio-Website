@@ -145,28 +145,15 @@ function HeroCard() {
       transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
       className="relative mx-auto hidden w-full max-w-sm lg:block"
     >
-      <div className="border-glow animate-float rounded-3xl border border-border bg-card/70 p-6 backdrop-blur-sm">
-        <div className="flex items-center gap-2 pb-4">
-          <span className="h-3 w-3 rounded-full bg-danger/70" />
-          <span className="h-3 w-3 rounded-full bg-warning/70" />
-          <span className="h-3 w-3 rounded-full bg-success/70" />
-          <span className="ml-2 font-mono text-xs text-muted">~/whoami.ts</span>
-        </div>
-        <pre className="overflow-x-auto font-mono text-[13px] leading-relaxed text-muted">
-          <code>
-            <span className="text-accent">const</span>{" "}
-            <span className="text-secondary">dev</span> = {"{"}
-            {"\n"}  role: <span className="text-success">&quot;Full Stack&quot;</span>,
-            {"\n"}  stack: [<span className="text-success">&quot;TS&quot;</span>,{" "}
-            <span className="text-success">&quot;React&quot;</span>,{" "}
-            <span className="text-success">&quot;Node&quot;</span>],
-            {"\n"}  focus: <span className="text-success">&quot;great UX&quot;</span>,
-            {"\n"}  openToWork: <span className="text-primary">true</span>,
-            {"\n"}
-            {"}"};
-          </code>
-        </pre>
-      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/hero-character.png"
+        alt="Illustrated avatar of Sai Tarun Parasa waving hello"
+        width={900}
+        height={1000}
+        draggable={false}
+        className="animate-float mx-auto w-full max-w-xs select-none drop-shadow-2xl"
+      />
     </motion.div>
   );
 }
