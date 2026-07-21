@@ -122,7 +122,7 @@ Vercel natively supports everything this app uses (SSR, API routes, dynamic OG i
 1. Go to **https://vercel.com/new** and sign in **with your personal GitHub**.
 2. **Import** your repository.
 3. Framework preset: **Next.js** (auto-detected). Leave defaults — `vercel.json`
-   already sets the build command (`prisma generate && next build`) and security headers.
+   already sets the build command (`next build`) and security headers.
 4. (Optional) Add environment variables — see [Step 5](#step-5--environment-variables).
 5. Click **Deploy**. You'll get a live `*.vercel.app` URL in ~1–2 minutes.
 
@@ -159,10 +159,8 @@ live features you want. Full list in `.env.example`.
 | `NEXT_PUBLIC_GITHUB_USERNAME` | Live GitHub stats (`/api/github`) | Optional |
 | `GITHUB_TOKEN` | Higher GitHub API rate limits | Optional |
 | `NEXT_PUBLIC_LEETCODE_USERNAME` etc. | Coding-profile links | Optional |
-| `DATABASE_URL` | Persist contact messages / analytics | Optional |
 | `RESEND_API_KEY` + `CONTACT_TO_EMAIL` | Email delivery from contact form | Optional |
 | `GOOGLE_SHEETS_WEBHOOK_URL` | Save contact submissions to a Google Sheet | Optional |
-| `AUTH_SECRET` + `AUTH_URL` | Auth.js (scaffolded) | Optional |
 
 > Never commit real secrets. `.env` is git-ignored; only `.env.example` (no secrets) is tracked.
 
@@ -205,17 +203,6 @@ which appends it to your sheet.
 
 Submissions now append to the sheet in real time. Treat the `/exec` URL as a secret, and use a
 **personal** Google account (not a corporate one) for a personal site.
-
----
-
-## Step 6 — (Optional) Database
-
-Only if you set `DATABASE_URL` (e.g. a free Neon/Supabase Postgres):
-
-```bash
-npx prisma migrate deploy   # apply schema to the hosted DB
-npm run db:seed             # optional: seed sample rows
-```
 
 ---
 

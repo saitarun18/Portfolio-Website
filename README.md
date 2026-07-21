@@ -12,7 +12,6 @@ Stripe and Apple.
   <img alt="React" src="https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-v4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-6-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 </p>
 
 ---
@@ -24,9 +23,9 @@ Stripe and Apple.
 - **⌘K Command Palette** — instant navigation (cmdk), keyboard-first UX.
 - **~19 routes** — home, about, projects (+ dynamic detail pages), experience, skills, coding profiles, certifications, timeline, roadmap, blog (+ dynamic posts), research, achievements, open source, resume, contact, dashboard.
 - **Coding-profile dashboard** — GitHub / LeetCode / CodeChef / HackerRank aggregation with a contribution heatmap.
-- **Backend** — Prisma + PostgreSQL schema, contact API with Zod validation, GitHub & stats API routes. **Runs fine with no database** (graceful degradation).
+- **Backend** — contact API with Zod validation (best-effort email + Google Sheets sinks), GitHub & stats API routes. **Runs fine with zero configuration** (graceful degradation).
 - **SEO & PWA** — dynamic `sitemap.ts`, `robots.ts`, `manifest.ts`, dynamic OpenGraph image (`opengraph-image.tsx`), rich metadata.
-- **DevOps** — multi-stage `Dockerfile` (standalone output), `docker-compose` (app + Postgres + Redis), GitHub Actions CI, `vercel.json`.
+- **DevOps** — multi-stage `Dockerfile` (standalone output), `docker-compose` (app + Redis), GitHub Actions CI, `vercel.json`.
 
 ---
 
@@ -40,9 +39,9 @@ Stripe and Apple.
 | Motion        | Framer Motion, GSAP, Lenis                                    |
 | 3D (ready)    | three / @react-three/fiber v9 / drei v10                     |
 | Components    | Custom primitives, cmdk, sonner, lucide-react                |
-| Backend       | Prisma ORM, PostgreSQL, Redis (optional)                     |
+| Backend       | Next.js Route Handlers, Redis (optional)                     |
 | Validation    | Zod                                                          |
-| Tooling       | ESLint 9, Prettier, tsx                                       |
+| Tooling       | ESLint 9, Prettier                                           |
 
 ---
 
@@ -52,7 +51,7 @@ Stripe and Apple.
 > to Node 20 is already committed in `package.json`.
 
 ```bash
-# 1. Install dependencies (runs `prisma generate` automatically)
+# 1. Install dependencies
 npm install
 
 # 2. Copy environment variables (all optional for local dev)
@@ -77,8 +76,6 @@ database required.
 | `npm run lint`        | ESLint                                   |
 | `npm run typecheck`   | `tsc --noEmit`                           |
 | `npm run format`      | Prettier write                           |
-| `npm run db:seed`     | Seed the database                        |
-| `npm run prisma:studio` | Open Prisma Studio                     |
 
 ---
 
@@ -100,9 +97,8 @@ src/
 ├── config/site.ts      # ⭐ single source of truth — edit this to rebrand
 ├── constants/          # navigation
 ├── data/               # all dummy content (projects, skills, blog, …)
-├── lib/                # utils, db, validations
+├── lib/                # utils, validations
 └── types/              # shared TypeScript types
-prisma/                 # schema.prisma + seed.ts
 ```
 
 ---
@@ -126,25 +122,10 @@ Palette used:
 
 ---
 
-## 🗄️ Database (optional)
-
-The app runs without a database. To enable persistence (contact messages, analytics):
-
-```bash
-# point DATABASE_URL at Postgres in .env, then:
-npx prisma migrate dev --name init
-npm run db:seed
-```
-
-Models: `User`, `Account`, `Session`, `Project`, `Post`, `Certification`,
-`TimelineEvent`, `ContactMessage`, `PageView`.
-
----
-
 ## 🐳 Docker
 
 ```bash
-# Full stack: Next.js + Postgres + Redis
+# Full stack: Next.js + Redis
 docker compose up --build
 ```
 
@@ -164,8 +145,8 @@ CI (`.github/workflows/ci.yml`) runs lint → typecheck → build on every push/
 
 ## 🧭 What's real vs. scaffolded
 
-- ✅ **Fully built:** all pages/UI, design system, motion, command palette, SEO/PWA files, contact API with validation & graceful degradation, Prisma schema + seed, Docker/CI.
-- 🧩 **Scaffolded (wire up as needed):** Auth.js (schema is ready), live coding-profile fetching (dashboard uses dummy data + a sample GitHub route), MDX blog pipeline (content lives in `src/data/blog.ts`), Redis caching, real analytics.
+- ✅ **Fully built:** all pages/UI, design system, motion, command palette, SEO/PWA files, contact API with validation & graceful degradation, Docker/CI.
+- 🧩 **Scaffolded (wire up as needed):** live coding-profile fetching (dashboard uses dummy data + a sample GitHub route), MDX blog pipeline (content lives in `src/data/blog.ts`), Redis caching, real analytics.
 
 ---
 

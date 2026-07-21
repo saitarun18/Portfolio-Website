@@ -9,15 +9,9 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write .",
-    "postinstall": "prisma generate",
-    "prisma:generate": "prisma generate",
-    "prisma:migrate": "prisma migrate dev",
-    "prisma:studio": "prisma studio",
-    "db:seed": "tsx prisma/seed.ts"
+    "format": "prettier --write ."
   },
   "dependencies": {
-    "@prisma/client": "^6.1.0",
     "@react-three/drei": "^10.0.1",
     "@react-three/fiber": "^9.1.0",
     "clsx": "^2.1.1",
@@ -46,16 +40,11 @@
     "eslint-config-next": "^15.1.0",
     "postcss": "^8.4.49",
     "prettier": "^3.4.2",
-    "prisma": "^6.1.0",
     "tailwindcss": "^4.0.0",
-    "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   },
   "engines": {
     "node": ">=18.18.0"
-  },
-  "prisma": {
-    "seed": "tsx prisma/seed.ts"
   },
   "volta": {
     "node": "20.20.2"

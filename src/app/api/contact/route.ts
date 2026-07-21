@@ -21,17 +21,7 @@ export async function POST(request: Request) {
 
   const { name, email, subject, message } = parsed.data;
 
-  // 1) Best-effort persistence (skips cleanly if no database is configured).
-  if (process.env.DATABASE_URL) {
-    try {
-      const { db } = await import("@/lib/db");
-      await db.contactMessage.create({ data: { name, email, subject, message } });
-    } catch (err) {
-      console.error("[contact] persist failed:", err);
-    }
-  }
-
-  // 2) Best-effort email via Resend (no SDK needed — plain REST).
+  // 1) Best-effort email via Resend (no SDK needed — plain REST).
   if (process.env.RESEND_API_KEY && process.env.CONTACT_TO_EMAIL) {
     try {
       await fetch("https://api.resend.com/emails", {
@@ -53,7 +43,7 @@ export async function POST(request: Request) {
     }
   }
 
-  // 3) Best-effort Google Sheets via an Apps Script web-app webhook.
+  // 2) Best-effort Google Sheets via an Apps Script web-app webhook.
   if (process.env.GOOGLE_SHEETS_WEBHOOK_URL) {
     try {
       await fetch(process.env.GOOGLE_SHEETS_WEBHOOK_URL, {
@@ -73,7 +63,6 @@ export async function POST(request: Request) {
   }
 
   if (
-    !process.env.DATABASE_URL &&
     !process.env.RESEND_API_KEY &&
     !process.env.GOOGLE_SHEETS_WEBHOOK_URL
   ) {
