@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Command, Menu, X, Sparkles } from "lucide-react";
+import { Command, Menu, X } from "lucide-react";
 import { primaryNav } from "@/constants/navigation";
 import { ThemeToggle } from "./theme-toggle";
 import { useCommandPalette } from "@/components/shared/command-palette";
@@ -40,10 +40,10 @@ export function Navbar() {
       >
         <Link href="/" className="group flex items-center gap-2">
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-secondary to-accent text-white shadow-glow">
-            <Sparkles className="h-4 w-4" />
+            <span className="text-[13px] font-bold tracking-tight">ST</span>
           </span>
           <span className="text-sm font-semibold tracking-tight">
-            dev<span className="text-gradient">.ecosystem</span>
+            saitarun<span className="text-gradient">.dev</span>
           </span>
         </Link>
 

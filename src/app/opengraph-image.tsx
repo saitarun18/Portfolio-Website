@@ -33,12 +33,14 @@ export default function OpengraphImage() {
               alignItems: "center",
               justifyContent: "center",
               background: "linear-gradient(135deg, #38BDF8, #8B5CF6)",
-              fontSize: 40,
+              fontSize: 32,
+              fontWeight: 800,
+              letterSpacing: -1,
             }}
           >
-            ✦
+            ST
           </div>
-          <div style={{ fontSize: 28, color: "#94A3B8" }}>dev.ecosystem</div>
+          <div style={{ fontSize: 28, color: "#94A3B8" }}>saitarun.dev</div>
         </div>
         <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.05, letterSpacing: -2 }}>
           {siteConfig.name}

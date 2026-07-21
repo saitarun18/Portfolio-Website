@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Github, Linkedin, Twitter, Mail, Sparkles, ArrowUpRight } from "lucide-react";
+import { Github, Linkedin, Twitter, Mail, ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { navItems } from "@/constants/navigation";
 import { siteConfig, socialLinks } from "@/config/site";
@@ -19,10 +19,10 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-secondary to-accent text-white">
-                <Sparkles className="h-4 w-4" />
+                <span className="text-[13px] font-bold tracking-tight">ST</span>
               </span>
               <span className="font-semibold">
-                dev<span className="text-gradient">.ecosystem</span>
+                saitarun<span className="text-gradient">.dev</span>
               </span>
             </Link>
             <p className="max-w-sm text-sm text-muted">{siteConfig.description}</p>
