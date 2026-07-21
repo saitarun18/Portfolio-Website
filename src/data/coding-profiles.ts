@@ -3,57 +3,37 @@ import type { CodingProfile } from "@/types";
 export const codingProfiles: CodingProfile[] = [
   {
     platform: "GitHub",
-    handle: "your-username",
-    url: "https://github.com/your-username",
+    handle: "saitarun18",
+    url: "https://github.com/saitarun18",
     accent: "#38bdf8",
-    stats: [
-      { label: "Repositories", value: 96 },
-      { label: "Followers", value: "1.2K" },
-      { label: "Stars", value: "5.8K" },
-      { label: "Contributions", value: "2,340" },
-    ],
+    note: "Open-source projects, this portfolio's source, and data-engineering experiments.",
   },
   {
     platform: "LeetCode",
-    handle: "your-username",
-    url: "https://leetcode.com/your-username",
+    handle: "saitarunparasa",
+    url: "https://leetcode.com/u/saitarunparasa/",
     accent: "#f59e0b",
-    stats: [
-      { label: "Solved", value: 780 },
-      { label: "Easy", value: 260 },
-      { label: "Medium", value: 410 },
-      { label: "Hard", value: 110 },
-      { label: "Contest Rating", value: 2015 },
-    ],
+    note: "Data-structures & algorithms practice in Python and C++.",
   },
   {
     platform: "CodeChef",
-    handle: "your-username",
-    url: "https://codechef.com/users/your-username",
+    handle: "saitarun_9948",
+    url: "https://www.codechef.com/users/saitarun_9948",
     accent: "#8b5cf6",
-    stats: [
-      { label: "Stars", value: "5★" },
-      { label: "Rating", value: 2010 },
-      { label: "Global Rank", value: "#1,204" },
-    ],
+    note: "3★ competitive programmer — rated contest problem solving.",
+  },
+  {
+    platform: "Codeforces",
+    handle: "saitarun9948",
+    url: "https://codeforces.com/profile/saitarun9948",
+    accent: "#ef4444",
+    note: "Competitive programming — rated contest participation.",
   },
   {
     platform: "HackerRank",
-    handle: "your-username",
-    url: "https://hackerrank.com/your-username",
+    handle: "saitarun9948",
+    url: "https://www.hackerrank.com/profile/saitarun9948",
     accent: "#34d399",
-    stats: [
-      { label: "Badges", value: 14 },
-      { label: "Certificates", value: 6 },
-      { label: "Gold", value: 5 },
-    ],
+    note: "Problem-solving practice and skill certifications.",
   },
 ];
-
-/** 20 weeks x 7 days of pseudo-random contribution intensities (0-4). */
-export const contributionHeatmap: number[][] = Array.from({ length: 20 }, (_, w) =>
-  Array.from({ length: 7 }, (_, d) => {
-    const seed = (w * 7 + d) * 9301 + 49297;
-    return Math.floor((((seed % 233280) / 233280) * 5));
-  }),
-);

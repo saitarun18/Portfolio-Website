@@ -110,5 +110,5 @@ export interface CodingProfile {
   handle: string;
   url: string;
   accent: string;
-  stats: { label: string; value: string | number }[];
+  note: string;
 }

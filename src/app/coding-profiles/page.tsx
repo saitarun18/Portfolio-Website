@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
-import { ExternalLink, Activity } from "lucide-react";
+import { ExternalLink, BadgeCheck } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/shared/page-header";
-import { GlowCard, Card } from "@/components/ui/card";
+import { GlowCard } from "@/components/ui/card";
 import { Reveal } from "@/components/ui/reveal";
-import { ContributionHeatmap } from "@/components/shared/contribution-heatmap";
 import { codingProfiles } from "@/data/coding-profiles";
 
 export const metadata: Metadata = {
   title: "Coding Profiles",
-  description: "Aggregated stats across GitHub, LeetCode, CodeChef and HackerRank.",
+  description: "My verified profiles across GitHub, LeetCode, CodeChef, Codeforces and HackerRank.",
 };
 
 export default function CodingProfilesPage() {
@@ -17,68 +16,55 @@ export default function CodingProfilesPage() {
     <>
       <PageHeader
         eyebrow="Proof of work"
-        title="Coding profiles dashboard"
-        description="A unified view of my competitive programming and open-source footprint across platforms."
+        title="Coding profiles"
+        description="Verified links to my open-source and competitive-programming footprint across platforms."
       />
 
-      <Container className="space-y-8 pb-10">
+      <Container className="pb-10">
         <div className="grid gap-6 md:grid-cols-2">
           {codingProfiles.map((profile, i) => (
             <Reveal key={profile.platform} delay={i * 0.05}>
-              <GlowCard className="h-full p-6">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-3">
+              <a
+                href={profile.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block h-full focus:outline-none"
+              >
+                <GlowCard className="flex h-full flex-col p-6">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <span
+                        className="grid h-11 w-11 place-items-center rounded-xl font-bold"
+                        style={{
+                          background: `color-mix(in oklab, ${profile.accent} 18%, transparent)`,
+                          color: profile.accent,
+                        }}
+                      >
+                        {profile.platform[0]}
+                      </span>
+                      <div>
+                        <h3 className="font-semibold">{profile.platform}</h3>
+                        <p className="text-xs text-muted">@{profile.handle}</p>
+                      </div>
+                    </div>
                     <span
-                      className="grid h-11 w-11 place-items-center rounded-xl font-bold"
-                      style={{
-                        background: `color-mix(in oklab, ${profile.accent} 18%, transparent)`,
-                        color: profile.accent,
-                      }}
+                      className="inline-flex items-center gap-1 rounded-full border border-border bg-card-2/60 px-2.5 py-1 text-[11px] text-muted"
+                      style={{ color: profile.accent }}
                     >
-                      {profile.platform[0]}
+                      <BadgeCheck className="h-3.5 w-3.5" /> Verified
                     </span>
-                    <div>
-                      <h3 className="font-semibold">{profile.platform}</h3>
-                      <p className="text-xs text-muted">@{profile.handle}</p>
-                    </div>
                   </div>
-                  <a
-                    href={profile.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Open ${profile.platform}`}
-                    className="grid h-9 w-9 place-items-center rounded-lg border border-border text-muted hover:text-foreground"
-                  >
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
 
-                <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                  {profile.stats.map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="rounded-xl border border-border bg-card-2/60 p-3 text-center"
-                    >
-                      <p className="text-lg font-bold" style={{ color: profile.accent }}>
-                        {stat.value}
-                      </p>
-                      <p className="text-[11px] text-muted">{stat.label}</p>
-                    </div>
-                  ))}
-                </div>
-              </GlowCard>
+                  <p className="mt-4 text-sm text-muted">{profile.note}</p>
+
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-secondary transition-colors group-hover:text-foreground">
+                    View profile <ExternalLink className="h-4 w-4" />
+                  </span>
+                </GlowCard>
+              </a>
             </Reveal>
           ))}
         </div>
-
-        <Reveal>
-          <Card className="p-6">
-            <h3 className="mb-4 flex items-center gap-2 font-semibold">
-              <Activity className="h-5 w-5 text-secondary" /> Contribution activity
-            </h3>
-            <ContributionHeatmap />
-          </Card>
-        </Reveal>
       </Container>
     </>
   );
