@@ -18,7 +18,7 @@ const research = [
     abstract:
       "A systematic literature review and meta-analysis of public-health studies (PubMed, Web of Science) using Review Manager, with meta-regression and Egger regression performed in Python. The analysis revealed a significant improvement in children's cognitive and physical abilities. Published by Elsevier on behalf of the International Society for Prevention of Child Abuse and Neglect (Ref. CHIPRO 100110). Guided by Dr. Ramesh Athe.",
     tags: ["Meta-analysis", "Public Health", "Python", "Machine Learning"],
-    url: "#",
+    url: "https://www.researchgate.net/publication/389132072_Meta_analysis_approach_on_social_protection_of_children%27s_cognitive_development_and_Finance_Health_Care_through_randomized_controlled_trials",
   },
 ];
 
@@ -52,6 +52,8 @@ export default function ResearchPage() {
                       ))}
                       <a
                         href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="ml-auto inline-flex items-center gap-1 text-sm font-medium text-secondary hover:text-foreground"
                       >
                         <FileText className="h-4 w-4" /> Read <ExternalLink className="h-3.5 w-3.5" />

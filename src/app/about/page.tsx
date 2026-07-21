@@ -29,16 +29,20 @@ export default function AboutPage() {
               <h3 className="text-xl font-semibold">Biography</h3>
               <div className="mt-4 space-y-4 text-muted">
                 <p>
-                  I&apos;m a full stack engineer with 5+ years of experience turning
-                  ambiguous problems into polished, production-grade products. My
-                  sweet spot is the intersection of thoughtful design and solid
-                  engineering — systems that are fast, resilient and a joy to use.
+                  I&apos;m a software engineer specializing in data &amp; ML platform
+                  engineering. Working as a LinkedIn supplier via MAQ Software, I
+                  migrate large-scale real-time systems and build automation that
+                  turns manual, one-off processes into pipelines that scale — most
+                  recently moving 1,400+ streaming jobs from Samza to Flink on
+                  Kubernetes and automating TensorFlow→PyTorch migration across 100+
+                  models.
                 </p>
                 <p>
-                  I&apos;ve led teams, shipped SaaS platforms handling millions of
-                  events, and maintained open-source libraries used by thousands of
-                  developers. I care deeply about developer experience, performance
-                  and the small details that make software feel premium.
+                  I hold a B.Tech in Computer Science from IIIT Dharwad, co-authored
+                  a published meta-analysis in the Journal of Child Protection and
+                  Practice (Elsevier), and enjoy competitive programming. I care about
+                  reliable data pipelines, observability, and the automation that lets
+                  teams ship faster with confidence.
                 </p>
               </div>
             </GlowCard>
