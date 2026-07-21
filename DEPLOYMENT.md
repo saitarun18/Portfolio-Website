@@ -161,9 +161,50 @@ live features you want. Full list in `.env.example`.
 | `NEXT_PUBLIC_LEETCODE_USERNAME` etc. | Coding-profile links | Optional |
 | `DATABASE_URL` | Persist contact messages / analytics | Optional |
 | `RESEND_API_KEY` + `CONTACT_TO_EMAIL` | Email delivery from contact form | Optional |
+| `GOOGLE_SHEETS_WEBHOOK_URL` | Save contact submissions to a Google Sheet | Optional |
 | `AUTH_SECRET` + `AUTH_URL` | Auth.js (scaffolded) | Optional |
 
 > Never commit real secrets. `.env` is git-ignored; only `.env.example` (no secrets) is tracked.
+
+---
+
+## Step 5b — (Optional) Contact form → Google Sheets
+
+Save every contact submission as a row in a Google Sheet — no API keys, no npm packages.
+The Next.js route (`/api/contact`) POSTs each message to a Google Apps Script web app,
+which appends it to your sheet.
+
+1. Create a sheet at **[sheets.new](https://sheets.new)**. Rename the first tab to
+   **Contacts** and add a header row: `Date | Name | Email | Subject | Message`.
+2. In the sheet: **Extensions → Apps Script**. Replace any boilerplate with:
+
+   ```javascript
+   function doPost(e) {
+     try {
+       var ss = SpreadsheetApp.getActiveSpreadsheet();
+       var sheet = ss.getSheetByName('Contacts') || ss.getSheets()[0];
+       var d = JSON.parse(e.postData.contents);
+       sheet.appendRow([d.date || new Date(), d.name, d.email, d.subject, d.message]);
+       return ContentService
+         .createTextOutput(JSON.stringify({ ok: true }))
+         .setMimeType(ContentService.MimeType.JSON);
+     } catch (err) {
+       return ContentService
+         .createTextOutput(JSON.stringify({ ok: false, error: String(err) }))
+         .setMimeType(ContentService.MimeType.JSON);
+     }
+   }
+   ```
+
+3. **Deploy → New deployment → Type: Web app.** Set **Execute as: Me** and
+   **Who has access: Anyone**. Deploy, authorize when prompted, and copy the
+   **Web app URL** (ends in `/exec`).
+4. Set it as `GOOGLE_SHEETS_WEBHOOK_URL`:
+   - **Local:** add to `.env` → `GOOGLE_SHEETS_WEBHOOK_URL="https://script.google.com/macros/s/…/exec"`
+   - **Vercel:** Project → Settings → Environment Variables → add the same key, then redeploy.
+
+Submissions now append to the sheet in real time. Treat the `/exec` URL as a secret, and use a
+**personal** Google account (not a corporate one) for a personal site.
 
 ---
 

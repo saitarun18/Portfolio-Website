@@ -53,7 +53,30 @@ export async function POST(request: Request) {
     }
   }
 
-  if (!process.env.DATABASE_URL && !process.env.RESEND_API_KEY) {
+  // 3) Best-effort Google Sheets via an Apps Script web-app webhook.
+  if (process.env.GOOGLE_SHEETS_WEBHOOK_URL) {
+    try {
+      await fetch(process.env.GOOGLE_SHEETS_WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          date: new Date().toISOString(),
+          name,
+          email,
+          subject,
+          message,
+        }),
+      });
+    } catch (err) {
+      console.error("[contact] sheets failed:", err);
+    }
+  }
+
+  if (
+    !process.env.DATABASE_URL &&
+    !process.env.RESEND_API_KEY &&
+    !process.env.GOOGLE_SHEETS_WEBHOOK_URL
+  ) {
     console.info("[contact] received (dev, no sink configured):", {
       name,
       email,
