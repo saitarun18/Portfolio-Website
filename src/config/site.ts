@@ -14,7 +14,7 @@ export const siteConfig = {
   location: "Hyderabad, India",
   availability: "available" as Availability,
   email: "saitarunparasa096@gmail.com",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/images/SaiTarunParasaResume.pdf",
   // No dedicated scheduling link yet — falls back to LinkedIn. Replace with a Cal.com/Calendly URL when ready.
   calendarUrl: "https://www.linkedin.com/in/sai-tarun-parasa-b37164216/",
   keywords: [
