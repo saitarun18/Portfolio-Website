@@ -2,6 +2,40 @@ import type { Certification } from "@/types";
 
 export const certifications: Certification[] = [
   {
+    title: "AI Agent Builder",
+    issuer: "Microsoft",
+    date: "2025-10",
+    credentialId: "AB-620",
+    verifyUrl: "https://learn.microsoft.com/en-us/credentials/certifications/",
+    skills: ["AI Agents", "GitHub Copilot", "Automation", "LLMs"],
+  },
+  {
+    title: "Developing AI Solutions",
+    issuer: "Microsoft",
+    date: "2025-08",
+    credentialId: "DP-800",
+    verifyUrl: "https://learn.microsoft.com/en-us/credentials/certifications/",
+    skills: ["Azure AI", "Generative AI", "AI Solutions", "Python"],
+  },
+  {
+    title: "Designing and Implementing a Microsoft Azure AI Solution",
+    issuer: "Microsoft",
+    date: "2025-06",
+    credentialId: "AI-102",
+    verifyUrl:
+      "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+    skills: ["Azure AI", "Cognitive Services", "Azure OpenAI", "NLP"],
+  },
+  {
+    title: "GitHub Copilot",
+    issuer: "GitHub / Microsoft",
+    date: "2024-11",
+    credentialId: "GH-300",
+    verifyUrl:
+      "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+    skills: ["GitHub Copilot", "AI Pair Programming", "Developer Productivity"],
+  },
+  {
     title: "Microsoft Certified: Fabric Data Engineer Associate",
     issuer: "Microsoft",
     date: "2024-10",
@@ -29,13 +63,12 @@ export const certifications: Certification[] = [
     skills: ["Azure", "Cloud", "APIs", "Serverless"],
   },
   {
-    title: "GitHub Copilot",
-    issuer: "GitHub / Microsoft",
-    date: "2024-11",
-    credentialId: "GH-300",
-    verifyUrl:
-      "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
-    skills: ["GitHub Copilot", "AI Pair Programming", "Developer Productivity"],
+    title: "EF Standard English Test (EF SET)",
+    issuer: "EF Education First",
+    date: "2025-03",
+    credentialId: "EF-SET",
+    verifyUrl: "https://www.efset.org/english-certificate/",
+    skills: ["English Proficiency", "Communication"],
   },
   {
     title: "Machine Learning Specialization",
