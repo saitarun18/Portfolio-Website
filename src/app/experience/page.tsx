@@ -51,14 +51,34 @@ export default function ExperiencePage() {
 
                 <p className="mt-4 text-muted">{job.summary}</p>
 
-                <ul className="mt-4 space-y-2">
-                  {job.highlights.map((h) => (
-                    <li key={h} className="flex gap-2.5 text-sm text-muted">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" />
-                      {h}
-                    </li>
-                  ))}
-                </ul>
+                {job.projects ? (
+                  <div className="mt-5 space-y-5">
+                    {job.projects.map((project) => (
+                      <div key={project.name}>
+                        <h4 className="text-sm font-semibold text-foreground">
+                          {project.name}
+                        </h4>
+                        <ul className="mt-2 space-y-2">
+                          {project.highlights.map((h) => (
+                            <li key={h} className="flex gap-2.5 text-sm text-muted">
+                              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" />
+                              {h}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <ul className="mt-4 space-y-2">
+                    {job.highlights?.map((h) => (
+                      <li key={h} className="flex gap-2.5 text-sm text-muted">
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" />
+                        {h}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 <div className="mt-5 flex flex-wrap gap-1.5">
                   {job.stack.map((tech) => (

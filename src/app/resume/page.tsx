@@ -60,12 +60,26 @@ export default function ResumePage() {
                         </span>
                       </div>
                       <ul className="mt-2 space-y-1.5">
-                        {job.highlights.map((h) => (
-                          <li key={h} className="flex gap-2 text-sm text-muted">
-                            <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-secondary" />
-                            {h}
-                          </li>
-                        ))}
+                        {job.projects
+                          ? job.projects.map((project) => (
+                              <li key={project.name} className="text-sm">
+                                <p className="font-medium text-foreground">{project.name}</p>
+                                <ul className="mt-1 space-y-1.5">
+                                  {project.highlights.map((h) => (
+                                    <li key={h} className="flex gap-2 text-sm text-muted">
+                                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-secondary" />
+                                      {h}
+                                    </li>
+                                  ))}
+                                </ul>
+                              </li>
+                            ))
+                          : job.highlights?.map((h) => (
+                              <li key={h} className="flex gap-2 text-sm text-muted">
+                                <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-secondary" />
+                                {h}
+                              </li>
+                            ))}
                       </ul>
                     </div>
                   ))}

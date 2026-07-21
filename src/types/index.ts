@@ -45,6 +45,11 @@ export interface SkillGroup {
   skills: SkillNode[];
 }
 
+export interface ExperienceProject {
+  name: string;
+  highlights: string[];
+}
+
 export interface ExperienceItem {
   role: string;
   company: string;
@@ -53,7 +58,8 @@ export interface ExperienceItem {
   end: string | "Present";
   location: string;
   summary: string;
-  highlights: string[];
+  highlights?: string[];
+  projects?: ExperienceProject[];
   stack: string[];
 }
 
