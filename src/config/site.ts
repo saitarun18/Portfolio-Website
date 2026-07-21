@@ -15,8 +15,8 @@ export const siteConfig = {
   availability: "available" as Availability,
   email: "saitarunparasa096@gmail.com",
   resumeUrl: "/images/SaiTarunParasaResume.pdf",
-  // No dedicated scheduling link yet — falls back to LinkedIn. Replace with a Cal.com/Calendly URL when ready.
-  calendarUrl: "https://www.linkedin.com/in/sai-tarun-parasa-b37164216/",
+  // Google Calendar appointment scheduling page — visitors can book a time slot directly.
+  calendarUrl: "https://calendar.app.google/8R9NgkHmxcfx8b3R9",
   keywords: [
     "Sai Tarun Parasa",
     "Software Engineer",
