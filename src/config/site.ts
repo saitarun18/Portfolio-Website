@@ -4,36 +4,37 @@ import type { Availability } from "@/types";
  * Central site configuration. Edit this single file to rebrand the whole site.
  */
 export const siteConfig = {
-  name: "Your Name",
-  role: "Full Stack Developer",
-  tagline: "Building premium digital products end-to-end.",
+  name: "Sai Tarun Parasa",
+  role: "Software Engineer & Data Engineer",
+  tagline: "5 years building software, 2 years turning data into real-world products.",
   description:
-    "The centralized professional dashboard of Your Name — projects, experience, coding profiles, writing and live activity, in one premium developer ecosystem.",
+    "The professional home of Sai Tarun Parasa — a Software & Data Engineer building scalable applications and data platforms. Projects, experience, coding profiles, writing and live activity in one place.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   ogImage: "/og.png",
-  location: "Remote / Worldwide",
+  location: "Hyderabad, India",
   availability: "available" as Availability,
-  email: "you@example.com",
+  email: "saitarunparasa096@gmail.com",
   resumeUrl: "/resume.pdf",
-  calendarUrl: "https://cal.com/your-handle",
+  // No dedicated scheduling link yet — falls back to LinkedIn. Replace with a Cal.com/Calendly URL when ready.
+  calendarUrl: "https://www.linkedin.com/in/sai-tarun-parasa-b37164216/",
   keywords: [
-    "Full Stack Developer",
-    "React",
-    "Next.js",
-    "TypeScript",
-    "Node.js",
-    "Portfolio",
+    "Sai Tarun Parasa",
     "Software Engineer",
+    "Data Engineer",
+    "Python",
+    "SQL",
+    "Data Pipelines",
+    "ETL",
+    "Backend Development",
   ],
-  authorTwitter: "@yourhandle",
+  authorTwitter: "@saitarunparasa",
 } as const;
 
 export const socialLinks = {
-  github: "https://github.com/your-username",
-  linkedin: "https://linkedin.com/in/your-username",
-  twitter: "https://twitter.com/yourhandle",
-  discord: "https://discord.com/users/yourid",
-  email: "mailto:you@example.com",
+  github: "https://github.com/saitarun18",
+  linkedin: "https://www.linkedin.com/in/sai-tarun-parasa-b37164216/",
+  twitter: "https://x.com/saitarunparasa",
+  email: "mailto:saitarunparasa096@gmail.com",
 } as const;
 
 export type SocialPlatform = keyof typeof socialLinks;

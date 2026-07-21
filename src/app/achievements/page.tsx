@@ -11,12 +11,11 @@ export const metadata: Metadata = {
 };
 
 const achievements = [
-  { icon: Trophy, title: "1st place — AI Buildathon 2025", detail: "Built a multi-modal RAG assistant in 48 hours, beating 120+ teams.", accent: "var(--warning)" },
-  { icon: Medal, title: "Top 1% — LeetCode Global", detail: "Contest rating of 2015 across 40+ rated contests.", accent: "var(--secondary)" },
-  { icon: Star, title: "3.4K+ GitHub stars", detail: "Open-source design system adopted by teams worldwide.", accent: "var(--accent)" },
-  { icon: Award, title: "Awwwards Honorable Mention", detail: "Recognized for a WebGL portfolio experience.", accent: "var(--primary)" },
-  { icon: Trophy, title: "Employee of the Quarter", detail: "For leading a critical performance initiative.", accent: "var(--success)" },
-  { icon: Medal, title: "Speaker — Regional JS Meetup", detail: "Talk on type-safe full-stack architecture.", accent: "var(--secondary)" },
+  { icon: Trophy, title: "Global Rank 58 — CSS Battle", detail: "Ranked 58 out of 250,000 developers worldwide (August 2022).", accent: "var(--warning)" },
+  { icon: Medal, title: "2nd place — Linux, Bash & Git Workshop", detail: "IEEE Computer Society, Summer Tech Fest 2022 at IIIT Dharwad.", accent: "var(--secondary)" },
+  { icon: Star, title: "3★ on CodeChef", detail: "Achieved a 3-star competitive-programming rating.", accent: "var(--accent)" },
+  { icon: Award, title: "Google Cloud Facilitator Program", detail: "Earned Google goodies for completing program milestones.", accent: "var(--primary)" },
+  { icon: Medal, title: "6× Stakeholder Shout-outs", detail: "Recognized six times for on-time milestone delivery at work.", accent: "var(--success)" },
 ];
 
 export default function AchievementsPage() {

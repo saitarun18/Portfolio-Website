@@ -13,27 +13,11 @@ export const metadata: Metadata = {
 
 const research = [
   {
-    title: "Efficient Hybrid Retrieval for Developer Knowledge Bases",
-    venue: "Preprint · 2025",
+    title: "Meta-analysis on Children's Cognitive Development & Financial Healthcare",
+    venue: "Journal of Child Protection and Practice · Elsevier · 2024",
     abstract:
-      "A study on combining sparse and dense retrieval with lightweight re-ranking to improve grounding in code-aware RAG systems.",
-    tags: ["RAG", "Information Retrieval", "LLMs"],
-    url: "#",
-  },
-  {
-    title: "Content-Addressed Caching for Monorepo CI",
-    venue: "Engineering write-up · 2024",
-    abstract:
-      "How deterministic hashing and a DAG scheduler cut build times by 70% across a large monorepo.",
-    tags: ["Distributed Systems", "DevOps"],
-    url: "#",
-  },
-  {
-    title: "Perceptual Performance Budgets for WebGL",
-    venue: "Experiment · 2023",
-    abstract:
-      "Measuring the point of diminishing returns for shader complexity on mobile GPUs.",
-    tags: ["WebGL", "Performance"],
+      "A systematic literature review and meta-analysis of public-health studies (PubMed, Web of Science) using Review Manager, with meta-regression and Egger regression performed in Python. The analysis revealed a significant improvement in children's cognitive and physical abilities. Published by Elsevier on behalf of the International Society for Prevention of Child Abuse and Neglect (Ref. CHIPRO 100110). Guided by Dr. Ramesh Athe.",
+    tags: ["Meta-analysis", "Public Health", "Python", "Machine Learning"],
     url: "#",
   },
 ];

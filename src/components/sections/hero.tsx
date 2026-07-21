@@ -55,10 +55,10 @@ export function Hero() {
           >
             <TypingText
               phrases={[
-                "Full Stack Developer",
-                "Systems Architect",
-                "Open Source Author",
-                "AI Tinkerer",
+                "Software Engineer",
+                "Data Engineer",
+                "Backend Developer",
+                "Data Pipeline Builder",
               ]}
               className="text-foreground"
             />

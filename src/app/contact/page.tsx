@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MapPin, Calendar, Github, Linkedin, Twitter, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Calendar, Github, Linkedin, Twitter } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/shared/page-header";
 import { GlowCard, Card } from "@/components/ui/card";
@@ -13,10 +13,9 @@ export const metadata: Metadata = {
 
 const channels = [
   { icon: Mail, label: "Email", value: siteConfig.email, href: socialLinks.email },
-  { icon: Github, label: "GitHub", value: "@your-username", href: socialLinks.github },
-  { icon: Linkedin, label: "LinkedIn", value: "in/your-username", href: socialLinks.linkedin },
+  { icon: Github, label: "GitHub", value: "@saitarun18", href: socialLinks.github },
+  { icon: Linkedin, label: "LinkedIn", value: "in/sai-tarun-parasa", href: socialLinks.linkedin },
   { icon: Twitter, label: "Twitter", value: siteConfig.authorTwitter, href: socialLinks.twitter },
-  { icon: MessageCircle, label: "Discord", value: "your-handle", href: socialLinks.discord },
 ];
 
 export default function ContactPage() {
