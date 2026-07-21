@@ -1,11 +1,12 @@
-# ⚡ Developer Ecosystem
+# Sai Tarun Parasa — Portfolio
 
-An enterprise-grade **personal developer platform** — not just a portfolio, but a full
-ecosystem: a marketing-quality home page, project explorer, coding-profile dashboard,
-MDX-ready blog, timeline, roadmap, resume, and a graceful-degradation backend.
+**Software Engineer & Data Engineer** · Hyderabad, India
 
-Built with a modern, premium dark + neon aesthetic inspired by GitHub, Linear, Vercel,
-Stripe and Apple.
+> 5 years building software, 2 years turning data into real-world products.
+
+My personal developer platform — a marketing-quality home page, project explorer,
+coding-profile dashboard, blog, timeline, resume and a graceful-degradation backend,
+built with a premium dark + neon aesthetic.
 
 <p align="center">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs" />
@@ -14,68 +15,98 @@ Stripe and Apple.
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-v4-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sai-tarun-parasa-b37164216/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/saitarun18"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://calendar.app.google/8R9NgkHmxcfx8b3R9"><img alt="Book a call" src="https://img.shields.io/badge/Book%20a%20call-Google%20Calendar-34A853?style=for-the-badge&logo=googlecalendar&logoColor=white" /></a>
+  <a href="mailto:saitarunparasa096@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
 ---
 
-## ✨ Features
+## 🔗 Links
 
-- **Premium design system** — Tailwind v4 `@theme`, custom neon-glow utilities, aurora background, glassmorphism, cursor-following spotlight cards.
-- **Motion & interaction** — Framer Motion reveals, animated counters, typing text, tech marquee, Lenis smooth scroll, custom cursor, scroll progress.
-- **⌘K Command Palette** — instant navigation (cmdk), keyboard-first UX.
-- **~19 routes** — home, about, projects (+ dynamic detail pages), experience, skills, coding profiles, certifications, timeline, roadmap, blog (+ dynamic posts), research, achievements, open source, resume, contact, dashboard.
+- **Live demo:** _deploying to Vercel soon_ — run locally at `http://localhost:3000`
+- **LinkedIn:** https://www.linkedin.com/in/sai-tarun-parasa-b37164216/
+- **GitHub:** https://github.com/saitarun18
+- **Book a 30-min call:** https://calendar.app.google/8R9NgkHmxcfx8b3R9
+
+---
+
+## ⭐ Featured Projects
+
+### Appliance Scheduling Optimization · AI/ML · 2023
+Metaheuristic scheduling for smart homes. Benchmarks **BPSO**, **Differential Evolution**
+and **Harmonic Memory Search** to optimize residential appliance scheduling for cost,
+comfort and load balancing — BPSO won with the best Peak-to-Average Ratio (**1.090**).
+`Python` · `NumPy` · `BPSO` · `Differential Evolution` · `Harmonic Search`
+
+### Automatic Speech Recognition System · AI/ML · 2023
+Speaker-recognition system built on the **Kaldi** toolkit, extracting **i-vectors** and
+**x-vectors** from the IMSV dataset and evaluating robustness via Equal Error Rate across
+noise levels (x-vector EER **11.38%**).
+`Kaldi` · `Python` · `Linux` · `i-vector` · `x-vector`
+
+### React Weather App · Web · 2022
+Full-stack weather app on the **OpenWeather API** with **JWT** authentication, saved
+favorite locations, real-time conditions and a 7-day forecast.
+`React` · `Node.js` · `Express` · `MongoDB` · `OpenWeather API`
+
+> Full case studies (problem → solution → architecture) live in the **Projects** section of the site.
+
+---
+
+## ✨ Site Features
+
+- **Premium design system** — Tailwind v4 `@theme`, neon-glow utilities, aurora background, glassmorphism, spotlight cards.
+- **Motion & interaction** — Framer Motion reveals, animated counters, typing text, tech marquee, Lenis smooth scroll, custom cursor.
+- **⌘K Command Palette** — instant keyboard-first navigation (cmdk).
 - **Coding-profile dashboard** — GitHub / LeetCode / CodeChef / HackerRank aggregation with a contribution heatmap.
-- **Backend** — contact API with Zod validation (best-effort email + Google Sheets sinks), GitHub & stats API routes. **Runs fine with zero configuration** (graceful degradation).
-- **SEO & PWA** — dynamic `sitemap.ts`, `robots.ts`, `manifest.ts`, dynamic OpenGraph image (`opengraph-image.tsx`), rich metadata.
-- **DevOps** — multi-stage `Dockerfile` (standalone output), `docker-compose` (app + Redis), GitHub Actions CI, `vercel.json`.
+- **Contact form** — Zod-validated API that appends submissions to **Google Sheets** (plus optional email), with graceful degradation.
+- **SEO & PWA** — dynamic `sitemap.ts`, `robots.ts`, `manifest.ts`, dynamic OpenGraph image, rich metadata.
+- **DevOps** — multi-stage `Dockerfile` (standalone output), GitHub Actions CI, `vercel.json`.
 
 ---
 
 ## 🧱 Tech Stack
 
-| Layer         | Choice                                                        |
-| ------------- | ------------------------------------------------------------ |
-| Framework     | Next.js 15 (App Router, RSC, standalone output)              |
-| UI            | React 19 + TypeScript 5                                       |
-| Styling       | Tailwind CSS v4 (`@theme inline`, CSS variables)             |
-| Motion        | Framer Motion, GSAP, Lenis                                    |
-| 3D (ready)    | three / @react-three/fiber v9 / drei v10                     |
-| Components    | Custom primitives, cmdk, sonner, lucide-react                |
-| Backend       | Next.js Route Handlers, Redis (optional)                     |
-| Validation    | Zod                                                          |
-| Tooling       | ESLint 9, Prettier                                           |
+| Layer      | Choice                                            |
+| ---------- | ------------------------------------------------- |
+| Framework  | Next.js 15 (App Router, RSC, standalone output)   |
+| UI         | React 19 + TypeScript 5                           |
+| Styling    | Tailwind CSS v4 (`@theme inline`, CSS variables)  |
+| Motion     | Framer Motion, GSAP, Lenis                        |
+| Components | Custom primitives, cmdk, sonner, lucide-react     |
+| Backend    | Next.js Route Handlers                            |
+| Validation | Zod                                               |
+| Tooling    | ESLint 9, Prettier                                |
 
 ---
 
 ## 🚀 Quick Start
 
-> **Requires Node ≥ 18.18 (Node 20 recommended).** A [Volta](https://volta.sh) pin
-> to Node 20 is already committed in `package.json`.
+> Requires **Node ≥ 18.18** (Node 20 recommended; a Volta pin is committed in `package.json`).
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Copy environment variables (all optional for local dev)
-cp .env.example .env
-
-# 3. Start the dev server
+cp .env.example .env   # all vars optional for local dev
 npm run dev
 ```
 
-Open **http://localhost:3000**. The site works immediately with rich dummy data — no
-database required.
+Open **http://localhost:3000**. The site runs immediately — no database required.
 
 ---
 
 ## 📜 Scripts
 
-| Script                | Description                              |
-| --------------------- | ---------------------------------------- |
-| `npm run dev`         | Start the dev server                     |
-| `npm run build`       | Production build                         |
-| `npm run start`       | Serve the production build               |
-| `npm run lint`        | ESLint                                   |
-| `npm run typecheck`   | `tsc --noEmit`                           |
-| `npm run format`      | Prettier write                           |
+| Script              | Description                |
+| ------------------- | ------------------------- |
+| `npm run dev`       | Start the dev server      |
+| `npm run build`     | Production build          |
+| `npm run start`     | Serve the production build |
+| `npm run lint`      | ESLint                    |
+| `npm run typecheck` | `tsc --noEmit`            |
+| `npm run format`    | Prettier write            |
 
 ---
 
@@ -83,73 +114,43 @@ database required.
 
 ```
 src/
-├── app/                # App Router: pages, layouts, API routes, SEO & PWA files
-│   ├── (routes)/       # about, projects, blog, dashboard, contact, …
-│   ├── api/            # contact, github, stats
-│   ├── layout.tsx      # root layout: fonts, metadata, providers, chrome
-│   ├── opengraph-image.tsx  # dynamic OG image
-│   ├── manifest.ts · robots.ts · sitemap.ts · icon.svg
-├── components/
-│   ├── ui/             # button, card/glow-card, badge, container, headings…
-│   ├── layout/         # navbar, footer, theme provider/toggle
-│   ├── sections/       # hero, stats, featured projects, marquee, CTA…
-│   └── shared/         # command palette, custom cursor, heatmap, forms…
-├── config/site.ts      # ⭐ single source of truth — edit this to rebrand
-├── constants/          # navigation
-├── data/               # all dummy content (projects, skills, blog, …)
-├── lib/                # utils, validations
-└── types/              # shared TypeScript types
+├── app/            # App Router: pages, layouts, API routes, SEO & PWA files
+│   ├── api/        # contact, github, stats
+│   └── …           # about, projects, blog, dashboard, contact, resume, …
+├── components/     # ui/, layout/, sections/, shared/
+├── config/site.ts  # ⭐ single source of truth (name, role, socials, calendar)
+├── data/           # typed content (projects, skills, experience, …)
+├── lib/            # utils, validations
+└── types/          # shared TypeScript types
 ```
 
 ---
 
 ## 🎨 Customization
 
-1. **Identity** — edit `src/config/site.ts` (name, role, tagline, socials, availability).
-2. **Content** — edit the typed files in `src/data/` (projects, skills, experience, blog…).
-3. **Theme** — tweak the palette and neon utilities in `src/app/globals.css` (`@theme inline`).
+1. **Identity** — `src/config/site.ts` (name, role, tagline, socials, availability, calendar link).
+2. **Content** — the typed files in `src/data/` (projects, skills, experience…).
+3. **Theme** — palette & neon utilities in `src/app/globals.css` (`@theme inline`).
 4. **Navigation** — `src/constants/navigation.ts`.
-
-Palette used:
-
-| Token       | Hex       |
-| ----------- | --------- |
-| Primary     | `#2563EB` |
-| Secondary   | `#38BDF8` |
-| Accent      | `#8B5CF6` |
-| Background  | `#020617` |
-| Card        | `#0F172A` |
-
----
-
-## 🐳 Docker
-
-```bash
-# Full stack: Next.js + Redis
-docker compose up --build
-```
-
-The image uses Next.js **standalone** output for a small production runtime.
 
 ---
 
 ## ☁️ Deployment (Vercel)
 
-1. Push to GitHub and import the repo into Vercel.
-2. Add env vars from `.env.example` (all optional).
+1. Import this repo into Vercel.
+2. (Optional) add env vars — e.g. `GOOGLE_SHEETS_WEBHOOK_URL` for the contact form, `NEXT_PUBLIC_SITE_URL` for absolute URLs.
 3. Deploy — `vercel.json` sets the build command and security headers.
 
 CI (`.github/workflows/ci.yml`) runs lint → typecheck → build on every push/PR.
 
 ---
 
-## 🧭 What's real vs. scaffolded
+## 📬 Contact
 
-- ✅ **Fully built:** all pages/UI, design system, motion, command palette, SEO/PWA files, contact API with validation & graceful degradation, Docker/CI.
-- 🧩 **Scaffolded (wire up as needed):** live coding-profile fetching (dashboard uses dummy data + a sample GitHub route), MDX blog pipeline (content lives in `src/data/blog.ts`), Redis caching, real analytics.
+- **Email:** saitarunparasa096@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/sai-tarun-parasa-b37164216/
+- **Book a 30-min call:** https://calendar.app.google/8R9NgkHmxcfx8b3R9
 
 ---
 
-## 📄 License
-
-MIT — make it yours.
+<p align="center"><sub>Designed & developed by Sai Tarun Parasa · Built with Next.js 15</sub></p>
