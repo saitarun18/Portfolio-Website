@@ -16,7 +16,8 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
       transition={{ duration: 0.5, delay: (index % 3) * 0.08 }}
     >
       <GlowCard className="flex h-full flex-col">
-        <div className="relative aspect-[16/10] overflow-hidden rounded-t-2xl border-b border-border bg-gradient-to-br from-card-2 to-card">
+        <div className="flex h-full flex-col">
+          <div className="relative aspect-[16/10] overflow-hidden rounded-t-2xl border-b border-border bg-gradient-to-br from-card-2 to-card">
           <div
             className="absolute inset-0 opacity-60"
             style={{
@@ -24,8 +25,8 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
                 "radial-gradient(120% 120% at 0% 0%, color-mix(in oklab, var(--secondary) 22%, transparent), transparent 45%), radial-gradient(120% 120% at 100% 100%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 45%)",
             }}
           />
-          <div className="absolute inset-0 grid place-items-center">
-            <span className="text-4xl font-bold tracking-tight text-foreground/80">
+          <div className="absolute inset-0 grid place-items-center px-6">
+            <span className="text-balance text-center text-4xl font-bold tracking-tight text-foreground/80">
               {project.title}
             </span>
           </div>
@@ -92,6 +93,7 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
               )}
             </div>
           </div>
+        </div>
         </div>
       </GlowCard>
     </motion.article>

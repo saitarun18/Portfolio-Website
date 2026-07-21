@@ -143,7 +143,7 @@ function HeroCard() {
       initial={{ opacity: 0, scale: 0.94, y: 20 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
       transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-      className="relative mx-auto hidden w-full max-w-sm lg:block"
+      className="relative mx-auto hidden w-full max-w-md lg:block"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
@@ -152,7 +152,7 @@ function HeroCard() {
         width={820}
         height={1230}
         draggable={false}
-        className="animate-float mx-auto w-full max-w-xs select-none drop-shadow-2xl"
+        className="animate-float mx-auto w-full select-none drop-shadow-2xl"
       />
     </motion.div>
   );
