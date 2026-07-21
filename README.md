@@ -2,7 +2,7 @@
 
 **Software Engineer & Data Engineer** · Hyderabad, India
 
-> 5 years building software, 2 years turning data into real-world products.
+> 3 years building software, 2 years turning data into real-world products.
 
 My personal developer platform — a marketing-quality home page, project explorer,
 coding-profile dashboard, blog, timeline, resume and a graceful-degradation backend,
