@@ -149,8 +149,8 @@ function HeroCard() {
       <img
         src="/images/hero-character.png"
         alt="Illustrated avatar of Sai Tarun Parasa waving hello"
-        width={900}
-        height={1000}
+        width={820}
+        height={1230}
         draggable={false}
         className="animate-float mx-auto w-full max-w-xs select-none drop-shadow-2xl"
       />
